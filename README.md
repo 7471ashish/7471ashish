@@ -25,7 +25,7 @@ and modern web applications.
 - 🧪 Experience with **Machine Learning and Deep Learning**
 - 💻 Strong foundation in **C++ and Data Structures & Algorithms**
 - ☁️ Exploring **AWS Bedrock and cloud AI systems**
-- 🏆 Solved **500+ programming problems**
+- 🏆 Solved **1000+ programming problems**
 - 🚀 Currently focused on advanced **Agentic AI architectures**
 
 ---
