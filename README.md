@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Agentic%20AI-00A67E?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/DSA-1000%2B%20Problems-blue?style=for-the-badge" />
+ <img src="https://img.shields.io/badge/DSA-1000%2B%20Problems-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/IIIT%20Una-Information%20Technology-1f6feb?style=for-the-badge" />
 </p>
 
